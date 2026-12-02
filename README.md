@@ -93,6 +93,7 @@
 
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - Provides Figma layout information to AI coding agents.
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - Frontend UI generation MCP server — like v0 in your editor.
+- [Kite](https://github.com/kitedotnew/kite-agent-plugins) - Claude Code plugin and hosted MCP server that lets Claude draw editable frames, text and components on a shared design canvas.
 
 ### Code Intelligence
 
