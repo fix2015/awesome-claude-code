@@ -135,6 +135,7 @@
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - Gives your AI good taste; stops it from generating boring, generic slop.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your agent eyes to read Twitter, Reddit, YouTube, GitHub, and more — zero API fees.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 clinical & nutrition SKILL.md agent skills, Claude plugin marketplace, 41 calculators, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`, informational/non-diagnostic).
 - [career-ops](https://github.com/santifer/career-ops) - AI job search: scan portals, score listings, tailor CV, track applications.
 - [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from Claude Code to review code or delegate tasks (official OpenAI plugin).
 - [claude-hud](https://github.com/jarrodwatts/claude-hud) - Plugin showing context usage, active tools, running agents, and todo progress.
